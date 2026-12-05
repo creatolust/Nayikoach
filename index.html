@@ -14,7 +14,7 @@ body{margin:0;background:#FDF9F3}
 img{max-width:100%}
 .pagina{display:none}
 .pagina.activa{display:block}
-#pagina-mentoria a,#pagina-test a,#pagina-privacidad a{color:#4B5949}
+#pagina-mentoria a,#pagina-test a{color:#4B5949}
 #pagina-mentoria a:hover,#pagina-test a:hover{color:#2F382E}
 #pagina-evento a{color:#7B1E17}
 #pagina-evento a:hover{color:#4B5320}
@@ -107,6 +107,40 @@ img{max-width:100%}
 #pagina-mentorias .nm-foot a{color:#C5CCBA}
 @media (max-width:640px){.nm-header{padding:20px}.nm-nav{gap:4px 18px;font-size:12px}.nm-inner{padding:0 20px}.nm-card{padding:28px 22px}.nm-cards,.nm-frases{grid-template-columns:1fr}.nm-hero-in{padding-top:32px}}
 @media (prefers-reduced-motion: reduce){#pagina-mentorias a.nm-frase-link{transition:none}}
+/* Documentos legales y casillas de aceptación */
+.lg-wrap{width:100%;background:#FDF9F3;color:#3A4439;font-family:'Montserrat',system-ui,sans-serif;font-size:16px;line-height:1.7}
+.lg-in{max-width:46rem;margin:0 auto;padding:56px 24px 96px;box-sizing:border-box;display:flex;flex-direction:column;gap:32px}
+.lg-pagina a{color:#4B5949}
+.lg-back{align-self:flex-start;font-size:14px;font-weight:500}
+.lg-head{display:flex;flex-direction:column;gap:10px}
+.lg-kicker{margin:0;font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#8D7F70}
+.lg-h1{margin:0;font-family:'Lora',Georgia,serif;font-weight:400;font-size:clamp(2rem,5vw,2.8rem);line-height:1.15;color:#2F382E}
+.lg-h1 em{font-style:italic;color:#4B5949}
+.lg-ver{margin:0;color:#6B5F53;font-size:14px}
+.lg-intro{margin:6px 0 0}
+.lg-sec{display:flex;flex-direction:column;gap:12px}
+.lg-h2{margin:0;font-family:'Lora',Georgia,serif;font-weight:500;font-size:1.45rem;line-height:1.3;color:#2F382E}
+.lg-p{margin:0}
+.lg-ul{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:6px}
+.lg-otros{padding-top:24px;border-top:1px solid #E6DCCD;font-size:14px;color:#6B5F53}
+.nkc{display:flex;flex-direction:column;gap:12px;text-align:left}
+.nkc-aviso{margin:0;font-size:14px;line-height:1.55;color:#4B5949}
+.nkc-row{display:flex;align-items:flex-start;gap:10px 12px;flex-wrap:wrap}
+.nkc-row label{flex:1 1 220px;display:flex;align-items:flex-start;gap:12px;font-size:15px;line-height:1.5;color:#2F382E;cursor:pointer}
+.nkc-row input{flex:none;width:22px;height:22px;margin:1px 0 0;accent-color:#2F382E;cursor:pointer}
+.nkc-row a{flex:none;font-size:14px;font-weight:600;color:#4B5949!important;padding:2px 0;white-space:nowrap}
+.nkc-go{align-self:flex-start;display:inline-flex;align-items:center;min-height:48px;padding:0 26px;border:0;border-radius:999px;background:#2F382E;color:#FDF9F3;font-family:inherit;font-weight:600;font-size:15px;cursor:pointer}
+.nkc-go:disabled{background:#C9C2B6;color:#FFFFFF;cursor:not-allowed}
+.nkc-go:focus-visible,.nkc-row input:focus-visible,.nkm-x:focus-visible{outline:3px solid #C2A683;outline-offset:2px}
+.nkc-hint{margin:0;font-size:13px;color:#6B5F53}
+.nkc-done{margin:0;font-size:14px;color:#2F382E;background:#EEF1E6;border-radius:12px;padding:10px 14px}
+.nkm{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(31,42,28,.55)}
+.nkm[hidden]{display:none}
+.nkm-card{position:relative;width:100%;max-width:520px;max-height:calc(100vh - 40px);overflow:auto;box-sizing:border-box;background:#FDF9F3;border-radius:24px;padding:32px 28px 28px;font-family:'Montserrat',system-ui,sans-serif;color:#3A4439;box-shadow:0 30px 80px -30px rgba(0,0,0,.5)}
+.nkm-h{margin:0 0 14px;font-family:'Lora',Georgia,serif;font-weight:500;font-size:24px;line-height:1.25;color:#2F382E}
+.nkm-x{position:absolute;top:12px;right:12px;width:44px;height:44px;border:0;border-radius:50%;background:transparent;color:#4B5949;font-size:24px;line-height:1;cursor:pointer}
+.nkm-cancel{align-self:flex-start;min-height:44px;padding:0;border:0;background:transparent;color:#6B5F53;font-family:inherit;font-size:14px;text-decoration:underline;cursor:pointer}
+.lg-foot-links{display:flex;flex-wrap:wrap;gap:6px 18px}
 </style>
 </head>
 <body>
@@ -286,7 +320,7 @@ img{max-width:100%}
 </div>
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-top: 20px; border-top: 1px solid rgba(238, 241, 230, 0.16); font-size: 12px; color: #B3BBA8">
 <p style="margin: 0">© 2026 Nayikoach. Todos los derechos reservados.</p>
-<a href="#pagina-privacidad" style="color: #B3BBA8">Política de tratamiento de datos personales</a>
+<span class="lg-foot-links"><a href="#pagina-terminos" style="color: #B3BBA8">Términos y condiciones</a><a href="#pagina-privacidad" style="color: #B3BBA8">Política de privacidad</a><a href="#pagina-cookies" style="color: #B3BBA8">Política de cookies</a><a href="https://www.sic.gov.co" target="_blank" rel="noopener" style="color: #B3BBA8">Protección al consumidor: SIC</a></span>
 </div>
 </div>
 </div>
@@ -352,7 +386,7 @@ img{max-width:100%}
 </div>
 <div aria-hidden="true" class="nm-hills"><svg viewBox="0 0 1440 600" preserveAspectRatio="none" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;display:block"><path fill="#D3D5C6" d="M0 300 C 200 220, 380 230, 560 280 C 760 330, 900 210, 1100 230 C 1260 245, 1360 290, 1440 270 L1440 600 L0 600Z"></path><path fill="#B6BDA6" d="M0 380 C 160 320, 320 310, 480 360 C 640 410, 820 320, 1000 330 C 1180 340, 1320 390, 1440 360 L1440 600 L0 600Z"></path><path fill="#929F83" d="M0 450 C 220 380, 420 390, 600 440 C 780 490, 960 400, 1160 410 C 1300 418, 1380 450, 1440 440 L1440 600 L0 600Z"></path><path fill="#4B5949" d="M0 530 C 240 490, 480 500, 720 520 C 960 540, 1200 495, 1440 510 L1440 600 L0 600Z"></path></svg></div>
 </section>
-<footer class="nm-foot"><a href="#pagina-mentoria">← Volver a Nayikoach</a><span>© 2026 Nayikoach</span><a href="#pagina-privacidad">Política de datos</a></footer>
+<footer class="nm-foot"><a href="#pagina-mentoria">← Volver a Nayikoach</a><span>© 2026 Nayikoach</span><span class="lg-foot-links"><a href="#pagina-terminos" style="color: #C5CCBA">Términos y condiciones</a><a href="#pagina-privacidad" style="color: #C5CCBA">Política de privacidad</a><a href="#pagina-cookies" style="color: #C5CCBA">Política de cookies</a><a href="https://www.sic.gov.co" target="_blank" rel="noopener" style="color: #C5CCBA">Protección al consumidor: SIC</a></span></footer>
 </div>
 </div>
 
@@ -566,7 +600,7 @@ img{max-width:100%}
 <p style="margin: 0; font-size: 16px; color: #F3E1DE">Sábado 28 de noviembre · 9:30 a. m. · CoCo Chapinero Alto · $180.000</p>
 <div style="width: 100%; margin-top: 48px; padding-top: 24px; border-top: 1px solid rgba(255, 253, 248, 0.2); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13px; color: #F3E1DE">
 <p style="margin: 0">Diciembre a la Mesa Wellness · Nayiko Castillo &amp; Mary Betancourt</p>
-<a href="#ev-inicio" style="color: #FFFDF8">Volver arriba</a>
+<span class="lg-foot-links"><a href="#pagina-terminos" style="color: #FFFDF8">Términos y condiciones</a><a href="#pagina-privacidad" style="color: #FFFDF8">Política de privacidad</a><a href="#pagina-cookies" style="color: #FFFDF8">Política de cookies</a><a href="https://www.sic.gov.co" target="_blank" rel="noopener" style="color: #FFFDF8">Protección al consumidor: SIC</a><a href="#ev-inicio" style="color: #FFFDF8">Volver arriba</a></span>
 </div>
 </div>
 </footer>
@@ -574,24 +608,64 @@ img{max-width:100%}
 </div>
 </div>
 
-<!-- ============ PÁGINA: POLÍTICA DE DATOS ============ -->
-<div class="pagina" id="pagina-privacidad">
-<div style="width: 100%; background: #FDF9F3; color: #3A4439; font-family: 'Montserrat', system-ui, sans-serif; font-size: 16px; line-height: 1.7">
-<div style="max-width: 46rem; margin: 0 auto; padding: 56px 24px 96px; box-sizing: border-box; display: flex; flex-direction: column; gap: 36px">
-<a href="#pagina-mentoria" style="align-self: flex-start; font-size: 14px; font-weight: 500">← Volver a Nayikoach</a>
-<header style="display: flex; flex-direction: column; gap: 10px"><p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: #8D7F70">Nayikoach</p><h1 style="margin: 0; font-family: 'Lora', Georgia, serif; font-weight: 400; font-size: clamp(2rem, 5vw, 2.8rem); line-height: 1.15; color: #2F382E">Política de tratamiento de <em style="font-style: italic; color: #4B5949">datos personales</em></h1><p style="margin: 0; color: #6B5F53">Vigente desde el 28 de noviembre de 2026.</p><p style="margin: 0">Tus datos son tuyos. Aquí te cuento, en palabras sencillas, qué información recibo, para qué la uso y cómo puedes consultarla, corregirla o pedir que la borre, de acuerdo con la Ley 1581 de 2012 y sus decretos reglamentarios.</p></header>
-<section style="display: flex; flex-direction: column; gap: 12px"><h2 style="margin: 0; font-family: 'Lora', Georgia, serif; font-weight: 500; font-size: 1.45rem; line-height: 1.3; color: #2F382E">1. Quién es la responsable</h2><ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 6px"><li><strong>Responsable:</strong> Nayiko Castillo · Nayikoach</li><li><strong>Domicilio:</strong> Bogotá, Colombia</li><li><strong>Correo:</strong> <a href="mailto:nayikoach@gmail.com">nayikoach@gmail.com</a></li><li><strong>WhatsApp y teléfono:</strong> 301 581 5474</li></ul><p style="margin: 0">Yo misma atiendo las consultas y los reclamos sobre tus datos, por cualquiera de esos medios.</p></section>
-<section style="display: flex; flex-direction: column; gap: 12px"><h2 style="margin: 0; font-family: 'Lora', Georgia, serif; font-weight: 500; font-size: 1.45rem; line-height: 1.3; color: #2F382E">2. Qué datos recibo y cómo</h2><ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 6px"><li><strong>Cuando agendas una llamada:</strong> tu nombre, tu correo y lo que escribas al reservar, a través de la agenda de Google.</li><li><strong>Cuando me escribes por WhatsApp o por correo:</strong> tu nombre, tu número o correo y lo que decidas contarme.</li><li><strong>Cuando participas en una sesión, una mentoría o un encuentro:</strong> lo que compartas sobre tu alimentación, tu descanso, tu movimiento, tus emociones y tu salud.</li><li><strong>En el test “Descubre cómo te puedo ayudar”:</strong> tus respuestas se procesan solo en tu navegador y no se envían a ningún servidor. Para que no pierdas tu resultado si sales a WhatsApp, se guardan por un rato en esa misma pestaña del navegador y se borran al cerrarla o al volver a empezar el test. Solo me llegan si al final decides enviarme tu resultado por WhatsApp.</li></ul><p style="margin: 0">Esta página no usa cookies de publicidad ni herramientas de seguimiento. Sí carga tipografías de Google Fonts, así que tu navegador se conecta a servidores de Google para mostrarlas.</p></section>
-<section style="display: flex; flex-direction: column; gap: 12px"><h2 style="margin: 0; font-family: 'Lora', Georgia, serif; font-weight: 500; font-size: 1.45rem; line-height: 1.3; color: #2F382E">3. Para qué los uso</h2><ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 6px"><li>Responderte y agendar tus llamadas y sesiones.</li><li>Prestarte el servicio que contrataste: diseñar y acompañar tu proceso de bienestar.</li><li>Avisarte de próximos encuentros, talleres o servicios, solo si me dices que quieres recibir esa información. Puedes pedir que deje de escribirte cuando quieras.</li><li>Cumplir obligaciones legales, como la facturación.</li></ul><p style="margin: 0">No vendo ni alquilo tus datos.</p></section>
-<section style="display: flex; flex-direction: column; gap: 12px"><h2 style="margin: 0; font-family: 'Lora', Georgia, serif; font-weight: 500; font-size: 1.45rem; line-height: 1.3; color: #2F382E">4. Datos sobre tu salud</h2><p style="margin: 0">La información sobre tu salud, tus emociones o tu cuerpo es un dato sensible. Por eso:</p><ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 6px"><li>No estás obligada u obligado a compartirla. Responder sobre estos temas es siempre voluntario.</li><li>Solo la uso para acompañarte en tu proceso, y te pido tu autorización expresa antes de tratarla.</li><li>Ningún servicio depende de que la compartas.</li><li>Mi acompañamiento no reemplaza la atención médica ni psicológica, y no hago diagnósticos.</li></ul></section>
-<section style="display: flex; flex-direction: column; gap: 12px"><h2 style="margin: 0; font-family: 'Lora', Georgia, serif; font-weight: 500; font-size: 1.45rem; line-height: 1.3; color: #2F382E">5. Con quién se comparten</h2><p style="margin: 0">Tus datos no se comparten con otras personas o empresas para sus propios fines. Uso herramientas de terceros para comunicarme contigo y organizar la agenda, como Google (agenda y correo) y WhatsApp, que tratan la información según sus propias políticas.</p></section>
-<section style="display: flex; flex-direction: column; gap: 12px"><h2 style="margin: 0; font-family: 'Lora', Georgia, serif; font-weight: 500; font-size: 1.45rem; line-height: 1.3; color: #2F382E">6. Tus derechos</h2><p style="margin: 0">Como titular de tus datos, puedes:</p><ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 6px"><li>Conocer, actualizar y corregir tus datos.</li><li>Pedir prueba de la autorización que diste.</li><li>Saber, si lo pides, cómo se han usado tus datos.</li><li>Revocar tu autorización o pedir que borre tus datos, cuando no exista un deber legal o contractual de conservarlos.</li><li>Acceder gratis a tus datos.</li><li>Presentar quejas ante la Superintendencia de Industria y Comercio, después de haber hecho tu consulta o reclamo conmigo.</li></ul></section>
-<section style="display: flex; flex-direction: column; gap: 12px"><h2 style="margin: 0; font-family: 'Lora', Georgia, serif; font-weight: 500; font-size: 1.45rem; line-height: 1.3; color: #2F382E">7. Cómo ejercerlos</h2><p style="margin: 0">Escríbeme a <a href="mailto:nayikoach@gmail.com">nayikoach@gmail.com</a> con tu nombre, cómo contactarte y lo que necesitas.</p><ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 6px"><li><strong>Consultas</strong> (por ejemplo, qué datos tengo tuyos): te respondo en máximo 10 días hábiles. Si necesito más tiempo, te aviso el motivo y te respondo en máximo 5 días hábiles más.</li><li><strong>Reclamos</strong> (corregir, borrar o revocar la autorización): te respondo en máximo 15 días hábiles desde el día siguiente a recibirlos. Si necesito más tiempo, te aviso y te respondo en máximo 8 días hábiles más. Si al reclamo le falta información, te la pido en los 5 días siguientes; si pasan 2 meses sin que la envíes, se entiende que desististe.</li></ul></section>
-<section style="display: flex; flex-direction: column; gap: 12px"><h2 style="margin: 0; font-family: 'Lora', Georgia, serif; font-weight: 500; font-size: 1.45rem; line-height: 1.3; color: #2F382E">8. Cuánto tiempo los guardo y cómo los cuido</h2><p style="margin: 0">Guardo tus datos mientras dure nuestra relación y el tiempo necesario para las finalidades de esta política o para cumplir obligaciones legales. Después los borro. Los cuido con medidas razonables, como el acceso protegido a mis cuentas.</p></section>
-<section style="display: flex; flex-direction: column; gap: 12px"><h2 style="margin: 0; font-family: 'Lora', Georgia, serif; font-weight: 500; font-size: 1.45rem; line-height: 1.3; color: #2F382E">9. Menores de edad</h2><p style="margin: 0">Mis servicios son para personas adultas. Si una persona menor de edad participa en alguna actividad, sus datos se tratan solo con la autorización de su madre, padre o representante legal.</p></section>
-<section style="display: flex; flex-direction: column; gap: 12px"><h2 style="margin: 0; font-family: 'Lora', Georgia, serif; font-weight: 500; font-size: 1.45rem; line-height: 1.3; color: #2F382E">10. Cambios a esta política</h2><p style="margin: 0">Si cambio esta política de forma importante, la actualizaré en esta página y te avisaré antes de aplicar los cambios.</p></section>
+
+<!-- ============ PÁGINA: TÉRMINOS Y CONDICIONES ============ -->
+<div class="pagina lg-pagina" id="pagina-terminos">
+<div class="lg-wrap"><div class="lg-in">
+<a href="#pagina-mentoria" class="lg-back">← Volver a Nayikoach</a>
+<header class="lg-head"><p class="lg-kicker">Nayikoach</p><h1 class="lg-h1">Términos y <em>condiciones</em></h1><p class="lg-ver">Versión 1.0 · vigente desde el 4 de diciembre de 2026.</p><p class="lg-intro">Estas reglas explican cómo usar nayikoach.com y cómo funcionan las mentorías de Nayikoach. Cuando marcas la casilla de aceptación en un formulario de esta página, confirmas que las leíste y las aceptas. Si tienes dudas antes de aceptar, escríbeme.</p></header>
+<section class="lg-sec"><h2 class="lg-h2">1. Quién ofrece los servicios</h2><ul class="lg-ul"><li><strong>Responsable:</strong> Nayiko Castillo · Nayikoach</li><li><strong>Domicilio:</strong> Bogotá, Colombia</li><li><strong>Correo:</strong> <a href="mailto:nayikoach@gmail.com">nayikoach@gmail.com</a></li><li><strong>WhatsApp y teléfono:</strong> 301 581 5474</li></ul></section>
+<section class="lg-sec"><h2 class="lg-h2">2. Qué es Nayikoach, y qué no es</h2><p class="lg-p">Nayikoach es un servicio de mentoría y acompañamiento en hábitos y bienestar: alimentación consciente, movimiento, sueño y regulación emocional.</p><ul class="lg-ul"><li>No es un servicio de salud. No hago diagnósticos ni receto medicamentos, dietas terapéuticas o tratamientos.</li><li>No reemplaza la atención de tu médico, nutricionista, psicóloga o psicólogo.</li><li>Si tienes una condición de salud, estás en embarazo o tomas medicamentos, consulta con tu profesional de salud antes de hacer cambios.</li><li>En una emergencia llama al 123. Si necesitas apoyo emocional en Bogotá, puedes llamar a la Línea 106.</li></ul></section>
+<section class="lg-sec"><h2 class="lg-h2">3. El test y los contenidos de la página</h2><p class="lg-p">El test “Descubre cómo te puedo ayudar”, las recetas y los demás contenidos son orientativos y generales. No son un diagnóstico ni un consejo personalizado. El test se procesa en tu navegador y tu resultado solo me llega si tú decides enviármelo por WhatsApp.</p></section>
+<section class="lg-sec"><h2 class="lg-h2">4. Cómo se contrata una mentoría</h2><ul class="lg-ul"><li>Todo empieza con una llamada de descubrimiento de 15 minutos. Es gratis y no te obliga a contratar nada.</li><li>Antes de contratar, te informo por escrito (por WhatsApp o por correo) el alcance, la duración, la modalidad, el valor total en pesos colombianos, los medios de pago y las condiciones de reprogramación y cancelación de la mentoría que elijas.</li><li>La mentoría queda contratada cuando confirmas por escrito esas condiciones y haces el pago acordado.</li><li>Si en la página aparece algún valor, es informativo; el valor que aplica es el que te confirmo por escrito.</li></ul></section>
+<section class="lg-sec"><h2 class="lg-h2">5. Derecho de retracto</h2><p class="lg-p">Si contratas a distancia (por ejemplo, por WhatsApp, correo o teléfono), tienes derecho a retractarte, como lo establece el artículo 47 de la Ley 1480 de 2011 (Estatuto del Consumidor):</p><ul class="lg-ul"><li>Tienes cinco (5) días hábiles desde que se celebra el contrato para retractarte.</li><li>El derecho no aplica si la mentoría ya empezó con tu acuerdo.</li><li>Para ejercerlo, escríbeme a <a href="mailto:nayikoach@gmail.com">nayikoach@gmail.com</a> o al WhatsApp 301 581 5474 con tu nombre y la mentoría que contrataste.</li><li>Te devuelvo todo lo que pagaste, sin descuentos ni retenciones, en un plazo máximo de 30 días calendario.</li></ul></section>
+<section class="lg-sec"><h2 class="lg-h2">6. Tus compromisos</h2><ul class="lg-ul"><li>Darme información cierta y actualizada.</li><li>Ser mayor de edad. Si una mentoría involucra a una niña, niño o adolescente (por ejemplo, Loncheras Saludables), la contrata y la acompaña su madre, padre o representante legal.</li><li>Participar activamente en tu proceso. Los resultados dependen de muchos factores, incluido lo que practiques entre sesiones, así que no puedo garantizar un resultado específico.</li></ul></section>
+<section class="lg-sec"><h2 class="lg-h2">7. Propiedad intelectual</h2><ul class="lg-ul"><li>Los textos, el test, la metodología, las recetas, las fotos y el diseño de esta página son de Nayikoach o se usan con autorización de sus titulares.</li><li>Puedes usarlos para tu uso personal. No puedes copiarlos, venderlos ni publicarlos como propios sin autorización escrita.</li><li>El recetario de Diciembre a la Mesa es exclusivo para quienes asistieron. Por favor no lo redistribuyas.</li><li>Las marcas y logos de los aliados pertenecen a sus dueños y aparecen con su autorización.</li></ul></section>
+<section class="lg-sec"><h2 class="lg-h2">8. Enlaces y servicios de terceros</h2><p class="lg-p">La página enlaza a servicios de otras empresas, como la agenda de Google, WhatsApp, Instagram, Google Maps y las páginas de los aliados. Cada uno tiene sus propios términos y políticas, que aplican cuando los usas.</p></section>
+<section class="lg-sec"><h2 class="lg-h2">9. Responsabilidad</h2><p class="lg-p">Trabajo con cuidado y diligencia. No respondo por decisiones que tomes solo con base en los contenidos generales de la página, sin acompañamiento, ni por fallas de servicios de terceros como Google o WhatsApp. Nada de lo que dicen estos términos limita los derechos que te da la ley como consumidora o consumidor.</p></section>
+<section class="lg-sec"><h2 class="lg-h2">10. Peticiones, quejas y reclamos</h2><p class="lg-p">Escríbeme a <a href="mailto:nayikoach@gmail.com">nayikoach@gmail.com</a> o al WhatsApp 301 581 5474. Te respondo en un máximo de 15 días hábiles.</p><p class="lg-p">La autoridad de protección al consumidor en Colombia es la <a href="https://www.sic.gov.co" target="_blank" rel="noopener">Superintendencia de Industria y Comercio (sic.gov.co)</a>.</p></section>
+<section class="lg-sec"><h2 class="lg-h2">11. Datos personales y cookies</h2><p class="lg-p">El tratamiento de tus datos se rige por la <a href="#pagina-privacidad">Política de privacidad</a>. Lo que esta página guarda en tu navegador se explica en la <a href="#pagina-cookies">Política de cookies</a>.</p></section>
+<section class="lg-sec"><h2 class="lg-h2">12. Cambios a estos términos</h2><p class="lg-p">Si cambio estos términos, publicaré la nueva versión con su fecha. Cuando aceptas en un formulario, queda registrada la versión que aceptaste. Los cambios no afectan las condiciones de una mentoría que ya contrataste.</p></section>
+<section class="lg-sec"><h2 class="lg-h2">13. Ley aplicable</h2><p class="lg-p">Estos términos se rigen por las leyes de Colombia, en particular la Ley 1480 de 2011 (Estatuto del Consumidor), la Ley 527 de 1999 (comercio electrónico y mensajes de datos) y la Ley 1581 de 2012 (protección de datos personales).</p></section>
+<nav class="lg-otros" aria-label="Otros documentos legales">Otros documentos: <a href="#pagina-privacidad">Política de privacidad</a> · <a href="#pagina-cookies">Política de cookies</a></nav>
+</div></div>
 </div>
+
+<!-- ============ PÁGINA: POLÍTICA DE PRIVACIDAD ============ -->
+<div class="pagina lg-pagina" id="pagina-privacidad">
+<div class="lg-wrap"><div class="lg-in">
+<a href="#pagina-mentoria" class="lg-back">← Volver a Nayikoach</a>
+<header class="lg-head"><p class="lg-kicker">Nayikoach</p><h1 class="lg-h1">Política de privacidad y <em>tratamiento de datos personales</em></h1><p class="lg-ver">Versión 2.0 · vigente desde el 4 de diciembre de 2026. Reemplaza la versión del 28 de noviembre de 2026.</p><p class="lg-intro">Tus datos son tuyos. Aquí te cuento, en palabras sencillas, qué información recibo, para qué la uso y cómo puedes consultarla, corregirla o pedir que la borre, de acuerdo con la Ley 1581 de 2012 y el Decreto 1074 de 2015.</p></header>
+<section class="lg-sec"><h2 class="lg-h2">1. Quién es la responsable</h2><ul class="lg-ul"><li><strong>Responsable:</strong> Nayiko Castillo · Nayikoach</li><li><strong>Domicilio:</strong> Bogotá, Colombia</li><li><strong>Correo:</strong> <a href="mailto:nayikoach@gmail.com">nayikoach@gmail.com</a></li><li><strong>WhatsApp y teléfono:</strong> 301 581 5474</li></ul><p class="lg-p">Yo misma atiendo las consultas y los reclamos sobre tus datos, por cualquiera de esos medios.</p></section>
+<section class="lg-sec"><h2 class="lg-h2">2. Qué datos recibo y cómo</h2><ul class="lg-ul"><li><strong>Cuando agendas una llamada:</strong> tu nombre, tu correo y lo que escribas al reservar, a través de la agenda de Google.</li><li><strong>Cuando me escribes por WhatsApp o por correo:</strong> tu nombre, tu número o correo y lo que decidas contarme.</li><li><strong>Cuando participas en una sesión, una mentoría o un encuentro:</strong> lo que compartas sobre tu alimentación, tu descanso, tu movimiento, tus emociones y tu salud.</li><li><strong>En el test “Descubre cómo te puedo ayudar”:</strong> tus respuestas se procesan solo en tu navegador y no se envían a ningún servidor. Para que no pierdas tu resultado si sales a WhatsApp, se guardan por un rato en esa misma pestaña y se borran al cerrarla o al volver a empezar el test. Solo me llegan, junto con tu número de WhatsApp, si al final decides enviarme tu resultado.</li><li><strong>Cuando aceptas los términos y esta política en un formulario de la página:</strong> guardo un registro de tu aceptación con la fecha y la hora, un código de aceptación, el formulario que usaste, las versiones de los documentos que aceptaste, el texto exacto de cada casilla, la dirección de la página, el tipo de navegador y el idioma. Este registro no incluye tu nombre ni tus respuestas del test.</li><li><strong>Cuando visitas la página:</strong> el servicio que la aloja (GitHub) y Google Fonts, que entrega las tipografías, reciben datos técnicos como tu dirección IP. Esta página no usa cookies; los detalles están en la <a href="#pagina-cookies">Política de cookies</a>.</li></ul></section>
+<section class="lg-sec"><h2 class="lg-h2">3. Para qué los uso</h2><ul class="lg-ul"><li>Responderte y agendar tus llamadas y sesiones.</li><li>Prestarte el servicio que contrataste: diseñar y acompañar tu proceso de bienestar.</li><li>Guardar la prueba de tu autorización, como lo exige el artículo 2.2.2.25.2.5 del Decreto 1074 de 2015.</li><li>Avisarte de próximos encuentros, talleres o servicios, solo si me dices que quieres recibir esa información y por el canal que elijas. Te escribo de lunes a viernes entre 7:00 a. m. y 7:00 p. m. o los sábados entre 8:00 a. m. y 3:00 p. m., nunca domingos ni festivos (Ley 2300 de 2023). Puedes pedir que deje de escribirte cuando quieras.</li><li>Cumplir obligaciones legales, como la facturación.</li></ul><p class="lg-p">No vendo ni alquilo tus datos.</p></section>
+<section class="lg-sec"><h2 class="lg-h2">4. Datos sobre tu salud</h2><p class="lg-p">La información sobre tu salud, tus emociones o tu cuerpo es un dato sensible. Por eso:</p><ul class="lg-ul"><li>No estás obligada u obligado a compartirla. Responder preguntas sobre datos sensibles es siempre facultativo.</li><li>Antes de que me envíes datos de salud desde la página, te pido tu autorización explícita con una casilla aparte, que no viene marcada.</li><li>Solo la uso para acompañarte en tu proceso.</li><li>Ningún servicio depende de que la compartas.</li><li>Mi acompañamiento no reemplaza la atención médica ni psicológica, y no hago diagnósticos.</li></ul></section>
+<section class="lg-sec"><h2 class="lg-h2">5. Con quién se comparten</h2><p class="lg-p">Tus datos no se comparten con otras personas o empresas para sus propios fines. Uso herramientas de terceros que los tratan por mi cuenta, como encargados:</p><ul class="lg-ul"><li><strong>Google:</strong> la agenda, el correo y la hoja donde guardo el registro de aceptaciones.</li><li><strong>WhatsApp (Meta):</strong> los mensajes que me envías.</li><li><strong>GitHub:</strong> aloja esta página.</li></ul><p class="lg-p">Estas empresas guardan la información en servidores fuera de Colombia, por ejemplo en Estados Unidos. Al aceptar esta política autorizas esa transmisión internacional, que se hace solo para las finalidades descritas aquí. Cada empresa también aplica sus propias políticas.</p></section>
+<section class="lg-sec"><h2 class="lg-h2">6. Tus derechos</h2><p class="lg-p">Como titular de tus datos, puedes:</p><ul class="lg-ul"><li>Conocer, actualizar y corregir tus datos.</li><li>Pedir prueba de la autorización que diste. Si aceptaste en un formulario, basta con darme tu código de aceptación o la fecha aproximada.</li><li>Saber, si lo pides, cómo se han usado tus datos.</li><li>Revocar tu autorización o pedir que borre tus datos, cuando no exista un deber legal o contractual de conservarlos.</li><li>Acceder gratis a tus datos.</li><li>Presentar quejas ante la <a href="https://www.sic.gov.co" target="_blank" rel="noopener">Superintendencia de Industria y Comercio (sic.gov.co)</a>, después de haber hecho tu consulta o reclamo conmigo.</li></ul></section>
+<section class="lg-sec"><h2 class="lg-h2">7. Cómo ejercerlos</h2><p class="lg-p">Escríbeme a <a href="mailto:nayikoach@gmail.com">nayikoach@gmail.com</a> con tu nombre, cómo contactarte y lo que necesitas.</p><ul class="lg-ul"><li><strong>Consultas</strong> (por ejemplo, qué datos tengo tuyos): te respondo en máximo 10 días hábiles. Si necesito más tiempo, te aviso el motivo y te respondo en máximo 5 días hábiles más.</li><li><strong>Reclamos</strong> (corregir, borrar o revocar la autorización): te respondo en máximo 15 días hábiles desde el día siguiente a recibirlos. Si necesito más tiempo, te aviso y te respondo en máximo 8 días hábiles más. Si al reclamo le falta información, te la pido en los 5 días siguientes; si pasan 2 meses sin que la envíes, se entiende que desististe.</li></ul></section>
+<section class="lg-sec"><h2 class="lg-h2">8. Cuánto tiempo los guardo y cómo los cuido</h2><p class="lg-p">Guardo tus datos mientras dure nuestra relación y el tiempo necesario para las finalidades de esta política o para cumplir obligaciones legales. Después los borro. El registro de tu aceptación lo guardo mientras trate tus datos y el tiempo necesario para atender reclamos o requerimientos de las autoridades. Los cuido con medidas razonables, como el acceso protegido a mis cuentas.</p></section>
+<section class="lg-sec"><h2 class="lg-h2">9. Menores de edad</h2><p class="lg-p">Mis servicios son para personas adultas. Si una persona menor de edad participa en alguna actividad, sus datos se tratan solo con la autorización de su madre, padre o representante legal, y respetando su interés superior.</p></section>
+<section class="lg-sec"><h2 class="lg-h2">10. Cookies</h2><p class="lg-p">Esta página no usa cookies. Lo que guarda en tu navegador se explica en la <a href="#pagina-cookies">Política de cookies</a>.</p></section>
+<section class="lg-sec"><h2 class="lg-h2">11. Cambios a esta política</h2><p class="lg-p">Si cambio esta política de forma importante, publicaré la nueva versión con su fecha y te avisaré antes de aplicar los cambios. Si el cambio es sobre la finalidad del uso de tus datos, te pediré una nueva autorización.</p></section>
+<nav class="lg-otros" aria-label="Otros documentos legales">Otros documentos: <a href="#pagina-terminos">Términos y condiciones</a> · <a href="#pagina-cookies">Política de cookies</a></nav>
+</div></div>
 </div>
+
+<!-- ============ PÁGINA: POLÍTICA DE COOKIES ============ -->
+<div class="pagina lg-pagina" id="pagina-cookies">
+<div class="lg-wrap"><div class="lg-in">
+<a href="#pagina-mentoria" class="lg-back">← Volver a Nayikoach</a>
+<header class="lg-head"><p class="lg-kicker">Nayikoach</p><h1 class="lg-h1">Política de <em>cookies</em></h1><p class="lg-ver">Versión 1.0 · vigente desde el 4 de diciembre de 2026.</p><p class="lg-intro">Aquí te explico qué guarda esta página en tu navegador y con qué otros servicios se conecta.</p></header>
+<section class="lg-sec"><h2 class="lg-h2">1. Qué son las cookies</h2><p class="lg-p">Las cookies son pequeños archivos que una página web guarda en tu navegador para recordar información, por ejemplo tus preferencias o tu forma de navegar. Algunas se usan para medir visitas o mostrar publicidad.</p></section>
+<section class="lg-sec"><h2 class="lg-h2">2. ¿nayikoach.com usa cookies?</h2><p class="lg-p">No. Esta página no instala cookies propias ni de terceros: ni de publicidad, ni de medición, ni de redes sociales.</p></section>
+<section class="lg-sec"><h2 class="lg-h2">3. Lo que sí guarda en tu navegador</h2><ul class="lg-ul"><li><strong>Tu progreso en el test:</strong> mientras haces el test “Descubre cómo te puedo ayudar”, tus respuestas se guardan en el almacenamiento temporal de esa pestaña (sessionStorage), para que no pierdas tu resultado si sales a WhatsApp. No salen de tu dispositivo, yo no puedo verlas, y se borran al cerrar la pestaña, al volver a empezar el test o a las 12 horas.</li></ul></section>
+<section class="lg-sec"><h2 class="lg-h2">4. Servicios con los que se conecta</h2><ul class="lg-ul"><li><strong>Google Fonts:</strong> para mostrar las tipografías, tu navegador las pide a servidores de Google, que reciben tu dirección IP y datos técnicos del navegador.</li><li><strong>GitHub:</strong> aloja la página y puede registrar datos técnicos de acceso, como tu dirección IP.</li><li><strong>Registro de aceptaciones (Google):</strong> solo cuando aceptas los términos y la política en un formulario, se envía el registro que se describe en la <a href="#pagina-privacidad">Política de privacidad</a>.</li></ul></section>
+<section class="lg-sec"><h2 class="lg-h2">5. Cuando sales a otros sitios</h2><p class="lg-p">Si abres la agenda de Google, WhatsApp, Instagram, Google Maps o las páginas de los aliados, esos sitios pueden usar sus propias cookies según sus políticas.</p></section>
+<section class="lg-sec"><h2 class="lg-h2">6. ¿Por qué no aparece un aviso de cookies?</h2><p class="lg-p">En Colombia no hay una ley específica sobre cookies; cuando una cookie recoge datos personales se aplica la Ley 1581 de 2012 y se necesita tu autorización. Como esta página no usa cookies ni herramientas de seguimiento, no hay nada que aceptar. Si algún día agrego herramientas de medición o publicidad, te pediré permiso antes de activarlas y actualizaré esta política.</p></section>
+<section class="lg-sec"><h2 class="lg-h2">7. Cómo controlarlo</h2><p class="lg-p">Puedes borrar el almacenamiento de la página y bloquear cookies desde la configuración de tu navegador. Si lo haces, la página funciona igual; solo tendrías que repetir el test si sales a WhatsApp antes de ver tu resultado.</p></section>
+<section class="lg-sec"><h2 class="lg-h2">8. Contacto</h2><p class="lg-p">Si tienes preguntas, escríbeme a <a href="mailto:nayikoach@gmail.com">nayikoach@gmail.com</a>.</p></section>
+<nav class="lg-otros" aria-label="Otros documentos legales">Otros documentos: <a href="#pagina-terminos">Términos y condiciones</a> · <a href="#pagina-privacidad">Política de privacidad</a></nav>
+</div></div>
 </div>
 
 <!-- ============ PÁGINA: TEST ============ -->
@@ -605,7 +679,7 @@ img{max-width:100%}
 <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: #6B5F53">Test de bienestar</span>
 </header>
 
-<main style="position: relative; z-index: 2; width: 100%; max-width: 760px; margin: 0 auto; padding: 24px 24px 220px; box-sizing: border-box; flex: 1"><div id="nk-test-app"></div></main>
+<main style="position: relative; z-index: 2; width: 100%; max-width: 760px; margin: 0 auto; padding: 24px 24px 220px; box-sizing: border-box; flex: 1"><div id="nk-test-app"></div><p style="margin: 28px 0 0; font-size: 13px; color: #6B5F53"><span class="lg-foot-links"><a href="#pagina-terminos" style="color: #6B5F53">Términos y condiciones</a><a href="#pagina-privacidad" style="color: #6B5F53">Política de privacidad</a><a href="#pagina-cookies" style="color: #6B5F53">Política de cookies</a><a href="https://www.sic.gov.co" target="_blank" rel="noopener" style="color: #6B5F53">Protección al consumidor: SIC</a></span></p></main>
 
 <div aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: 0; height: 220px; z-index: 1">
 <svg viewBox="0 0 1440 600" preserveAspectRatio="none" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block">
@@ -619,6 +693,123 @@ img{max-width:100%}
 </div>
 </div>
 
+
+<div class="nkm" id="nk-consent-modal" hidden>
+<div class="nkm-card" role="dialog" aria-modal="true" aria-labelledby="nkm-titulo">
+<button type="button" class="nkm-x" data-nkm-close aria-label="Cerrar">×</button>
+<h2 class="nkm-h" id="nkm-titulo"></h2>
+<div id="nkm-body"></div>
+</div>
+</div>
+
+<script>
+/* Casillas de aceptación y registro de aceptaciones.
+   Cada aceptación se envía a una hoja de Google (Apps Script) con código, versiones y texto exacto de las casillas. */
+(function () {
+  var REGISTRO_URL = "https://script.google.com/macros/s/AKfycbxulzANYkYtn_tHNlvP1VcmDkmmyX5GUKLfNTD_M9Z2AD60IJZzlFQfKE5gmnoPyOrg/exec";
+  var VERS = {"terminos": "1.0", "privacidad": "2.0", "cookies": "1.0"};
+  var FORMS = {"agenda": {"titulo": "Antes de ir a la agenda", "aviso": "La agenda de Google te pedirá tu nombre y tu correo. Nayiko Castillo (Nayikoach) es la responsable de esos datos y los usa para confirmar y preparar tu llamada. Puedes consultarlos, corregirlos o pedir que se borren escribiendo a nayikoach@gmail.com.", "t": "He leído y acepto los Términos y condiciones.", "p": "He leído la Política de privacidad y autorizo el tratamiento de mis datos personales para agendar y preparar mi llamada. Si decido contar algo sobre mi salud, autorizo de forma explícita su tratamiento; compartirlo es opcional.", "boton": "Continuar a la agenda"}, "test-whatsapp": {"aviso": "Tu resultado incluye información sobre tu salud y tus hábitos, que son datos sensibles. Enviarlo es opcional: el test funciona igual si no lo envías. Si lo envías, Nayiko Castillo (Nayikoach) lo recibe por WhatsApp junto con tu número y lo usa solo para preparar tu llamada.", "t": "He leído y acepto los Términos y condiciones.", "p": "He leído la Política de privacidad y autorizo de forma explícita el tratamiento de los datos de salud y hábitos que incluye mi resultado, para que Nayiko prepare nuestra llamada.", "boton": "Envíame tu resultado por WhatsApp"}};
+  var AGENDA = "https://calendar.app.google/";
+
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+  function code() {
+    var a = "ABCDEFGHJKMNPQRSTUVWXYZ23456789", r = new Uint8Array(6), out = "";
+    (window.crypto || window.msCrypto).getRandomValues(r);
+    for (var i = 0; i < r.length; i++) out += a[r[i] % a.length];
+    var d = new Date(), p = function (n) { return (n < 10 ? "0" : "") + n; };
+    return "NK-" + d.getFullYear() + p(d.getMonth() + 1) + p(d.getDate()) + "-" + out;
+  }
+  function stamp(d) {
+    try { return d.toLocaleString("es-CO", { dateStyle: "long", timeStyle: "short", timeZone: "America/Bogota" }); } catch (e) { return d.toISOString(); }
+  }
+
+  /* Bloque con las dos casillas separadas, sin marcar, con su enlace al lado */
+  window.nkConsentBlock = function (form, label, extraHint) {
+    var f = FORMS[form];
+    return '<div class="nkc" data-nkc-form="' + form + '">' +
+      '<p class="nkc-aviso">' + esc(f.aviso) + '</p>' +
+      '<div class="nkc-row"><label><input type="checkbox" data-nkc="t"> <span>' + esc(f.t) + '</span></label>' +
+      '<a href="#pagina-terminos" target="_blank" rel="noopener" aria-label="Leer los Términos y condiciones (se abre en otra pestaña)">Leer los términos ↗</a></div>' +
+      '<div class="nkc-row"><label><input type="checkbox" data-nkc="p"> <span>' + esc(f.p) + '</span></label>' +
+      '<a href="#pagina-privacidad" target="_blank" rel="noopener" aria-label="Leer la Política de privacidad (se abre en otra pestaña)">Leer la política ↗</a></div>' +
+      '<button type="button" class="nkc-go" data-nkc-go disabled>' + esc(label || f.boton) + '</button>' +
+      '<p class="nkc-hint" data-nkc-hint>Marca las dos casillas para continuar.' + (extraHint ? " " + esc(extraHint) : "") + '</p>' +
+      '<p class="nkc-done" data-nkc-done hidden></p>' +
+      '</div>';
+  };
+
+  function registrar(form) {
+    var f = FORMS[form], now = new Date(), c = code();
+    var data = {
+      codigo: c, formulario: form, fecha_cliente: now.toISOString(),
+      zona_horaria: (Intl.DateTimeFormat().resolvedOptions().timeZone || ""),
+      terminos_acepto: true, terminos_version: VERS.terminos, terminos_texto: f.t,
+      privacidad_acepto: true, privacidad_version: VERS.privacidad, privacidad_texto: f.p,
+      pagina: (location.origin + location.pathname + location.hash).slice(0, 300),
+      navegador: (navigator.userAgent || "").slice(0, 300), idioma: navigator.language || ""
+    };
+    if (REGISTRO_URL) {
+      try {
+        fetch(REGISTRO_URL, { method: "POST", mode: "no-cors", keepalive: true, headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(data) });
+      } catch (e) {
+        try { navigator.sendBeacon(REGISTRO_URL, JSON.stringify(data)); } catch (e2) {}
+      }
+    } else if (window.console) { console.warn("Registro de aceptaciones sin configurar", data); }
+    return { codigo: c, fecha: now };
+  }
+
+  function done(block, r, href, form) {
+    var el = block.querySelector("[data-nkc-done]");
+    el.innerHTML = esc("Listo. Tu aceptación quedó registrada el " + stamp(r.fecha) + " con el código " + r.codigo + ". Si algún día necesitas una copia, escríbeme a nayikoach@gmail.com con ese código.") +
+      (href ? ' <a href="' + esc(href) + '" target="_blank" rel="noopener">' + (form === "agenda" ? "¿No se abrió la agenda? Ábrela aquí" : "¿No se abrió WhatsApp? Ábrelo aquí") + "</a>" : "");
+    el.hidden = false;
+    var h = block.querySelector("[data-nkc-hint]"); if (h) h.hidden = true;
+  }
+
+  document.addEventListener("change", function (e) {
+    var block = e.target.closest && e.target.closest(".nkc");
+    if (!block) return;
+    var all = block.querySelectorAll("input[data-nkc]"), ok = true;
+    for (var i = 0; i < all.length; i++) if (!all[i].checked) ok = false;
+    block.querySelector("[data-nkc-go]").disabled = !ok;
+  });
+
+  /* Ventana para la agenda */
+  var modal = document.getElementById("nk-consent-modal"), lastFocus = null, pendingHref = "";
+  function openModal(href) {
+    pendingHref = href; lastFocus = document.activeElement;
+    document.getElementById("nkm-titulo").textContent = FORMS.agenda.titulo;
+    document.getElementById("nkm-body").innerHTML = window.nkConsentBlock("agenda") + '<button type="button" class="nkm-cancel" data-nkm-close>Cancelar</button>';
+    modal.hidden = false;
+    var first = modal.querySelector("input"); if (first) first.focus();
+  }
+  function closeModal() { modal.hidden = true; pendingHref = ""; if (lastFocus && lastFocus.focus) lastFocus.focus(); }
+
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a[href]");
+    if (a && a.getAttribute("href").indexOf(AGENDA) === 0 && !a.closest(".nkc")) {
+      e.preventDefault(); openModal(a.getAttribute("href")); return;
+    }
+    if (e.target.closest && e.target.closest("[data-nkm-close]")) { closeModal(); return; }
+    if (e.target === modal) { closeModal(); return; }
+    var go = e.target.closest && e.target.closest("[data-nkc-go]");
+    if (go && !go.disabled) {
+      var block = go.closest(".nkc"), form = block.getAttribute("data-nkc-form");
+      var href = form === "agenda" ? pendingHref : block.getAttribute("data-nkc-href");
+      var r = registrar(form);
+      if (href) window.open(href, "_blank", "noopener");
+      go.disabled = true;
+      var inputs = block.querySelectorAll("input"); for (var i = 0; i < inputs.length; i++) inputs[i].disabled = true;
+      done(block, r, href, form);
+      if (form === "agenda") {
+        var c = modal.querySelector(".nkm-cancel"); if (c) c.textContent = "Cerrar";
+      }
+    }
+  }, true);
+
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !modal.hidden) closeModal(); });
+})();
+</script>
 <script>
 /* Navegación entre páginas: #pagina-mentoria, #pagina-evento, #pagina-test
    y anclas internas (#pilares, #ev-recetas, etc.) */
@@ -1216,7 +1407,7 @@ img{max-width:100%}
     } else {
       html += '<div id="nk-acciones" style="scroll-margin-top: 120px; display: flex; flex-direction: column; gap: 12px; align-items: flex-start"><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center"><a href="https://www.instagram.com/nayikoach/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 999px; background: #2F382E; color: #FDF9F3; font-weight: 600; font-size: 15px; text-decoration: none">Sígueme en Instagram</a><a href="https://calendar.app.google/9fVyH1uLDWWnKdKE9" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 12px; font-weight: 500; font-size: 15px">O agenda una llamada</a></div></div>';
     }
-    html += '<div style="display: flex; flex-direction: column; gap: 4px; padding-top: 16px; border-top: 1px solid #EFE6D8"><a href="' + esc(waSummary(title)) + '" target="_blank" rel="noopener" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; font-size: 15px">Envíame tu resultado por WhatsApp</a><p style="margin: 0; font-size: 13px; color: #6B5F53">Así llego a nuestra llamada sabiendo por dónde empezar. Solo se envía si tú lo decides.</p></div>';
+    html += '<div style="display: flex; flex-direction: column; gap: 10px; padding-top: 18px; border-top: 1px solid #EFE6D8"><p style="margin: 0; font-weight: 600; color: #2F382E">¿Quieres enviarme tu resultado?</p><p style="margin: 0; font-size: 14px; color: #6B5F53">Así llego a nuestra llamada sabiendo por dónde empezar. Solo se envía si tú lo decides.</p>' + window.nkConsentBlock("test-whatsapp").replace('class="nkc"', 'class="nkc" data-nkc-href="' + esc(waSummary(title)) + '"') + '</div>';
     if (NK_ST[path] && NK_ST[path].note) html += '<p style="margin: 0; font-size: 14px; color: #6B5F53">' + esc(NK_ST[path].note) + '</p>';
     if (path === "energia" || (path === "peso" && title === NK_PAT.P.name)) html += '<p style="margin: 0; font-size: 14px; color: #6B5F53">Si tu cansancio es muy intenso o lleva mucho tiempo, vale la pena consultarlo también con tu médico.</p>';
     if (path === "peso") html += '<p style="margin: 0; font-size: 14px; color: #6B5F53">Si tu relación con la comida o con tu cuerpo te está causando mucho sufrimiento, busca también el acompañamiento de un profesional de salud.</p>';
