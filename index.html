@@ -505,7 +505,7 @@ img{max-width:100%}
   /* Oferta limitada: bono Bienestar Connect con 25 % de descuento, del 25 al 31 dic 2026 (hora de Bogotá).
      Para verla antes de tiempo, agrega ?oferta=1 al enlace. */
   var OFERTA_DESDE = Date.parse("2026-12-25T00:00:00-05:00"), OFERTA_HASTA = Date.parse("2027-01-01T00:00:00-05:00");
-  var AGREGADOS = ["Mentoría de Etiquetado Nutricional", "Loncheras Saludables", "Mentoría en Ejercicio y Movimiento"];
+  var AGREGADOS = ["Mentoría de Etiquetado Nutricional", "Loncheras Saludables (presencial)", "Mentoría en Ejercicio y Movimiento"];
   function ofertaActiva() {
     var n = Date.now();
     return /[?&]oferta=1/.test(location.search) || (n >= OFERTA_DESDE && n < OFERTA_HASTA);
