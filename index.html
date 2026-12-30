@@ -157,7 +157,7 @@ img{max-width:100%}
 
 <!-- ============ PÁGINA: MENTORÍA (inicio) ============ -->
 <div class="pagina" id="pagina-mentoria">
-<div class="nk-oferta" data-nk-oferta role="region" aria-label="Oferta limitada"><span><strong>Oferta limitada · 25 al 31 de diciembre:</strong> 25&nbsp;% de descuento en el bono de Bienestar Connect.</span><a href="https://calendar.app.google/9fVyH1uLDWWnKdKE9" target="_blank" rel="noopener" class="nk-oferta-btn">Quiero mi bono</a><small>Aplica solo al bono de Bienestar Connect. Vigente hasta el 31 de diciembre de 2026, hora de Colombia.</small></div>
+<div class="nk-oferta" data-nk-oferta role="region" aria-label="Oferta limitada"><span><strong>Oferta limitada · hasta el 6 de enero:</strong> 25&nbsp;% de descuento en el bono de Bienestar Connect.</span><a href="https://calendar.app.google/9fVyH1uLDWWnKdKE9" target="_blank" rel="noopener" class="nk-oferta-btn">Quiero mi bono</a><small>Aplica solo al bono de Bienestar Connect. Vigente hasta el 6 de enero de 2027 a las 11:59 p. m., hora de Colombia.</small></div>
 <div style="width: 100%; background: #FDF9F3; color: #3A4439; font-family: 'Montserrat', system-ui, sans-serif; font-size: 17px; line-height: 1.65">
 
 
@@ -341,7 +341,7 @@ img{max-width:100%}
 
 <!-- ============ PÁGINA: MENTORÍAS ============ -->
 <div class="pagina" id="pagina-mentorias">
-<div class="nk-oferta" data-nk-oferta role="region" aria-label="Oferta limitada"><span><strong>Oferta limitada · 25 al 31 de diciembre:</strong> 25&nbsp;% de descuento en el bono de Bienestar Connect.</span><a href="https://calendar.app.google/9fVyH1uLDWWnKdKE9" target="_blank" rel="noopener" class="nk-oferta-btn">Quiero mi bono</a><small>Aplica solo al bono de Bienestar Connect. Vigente hasta el 31 de diciembre de 2026, hora de Colombia.</small></div>
+<div class="nk-oferta" data-nk-oferta role="region" aria-label="Oferta limitada"><span><strong>Oferta limitada · hasta el 6 de enero:</strong> 25&nbsp;% de descuento en el bono de Bienestar Connect.</span><a href="https://calendar.app.google/9fVyH1uLDWWnKdKE9" target="_blank" rel="noopener" class="nk-oferta-btn">Quiero mi bono</a><small>Aplica solo al bono de Bienestar Connect. Vigente hasta el 6 de enero de 2027 a las 11:59 p. m., hora de Colombia.</small></div>
 <div class="nm-wrap">
 <div class="nm-hero">
 <div aria-hidden="true" class="nk-glow nm-glow"></div>
@@ -502,9 +502,9 @@ img{max-width:100%}
   var FORMS = {"agenda": {"titulo": "Antes de ir a la agenda", "aviso": "La agenda de Google te pedirá tu nombre y tu correo. Nayiko Castillo (Nayikoach) es la responsable de esos datos y los usa para confirmar y preparar tu llamada. Puedes consultarlos, corregirlos o pedir que se borren escribiendo a nayikoach@gmail.com.", "t": "He leído y acepto los Términos y condiciones.", "p": "He leído la Política de privacidad y autorizo el tratamiento de mis datos personales para agendar y preparar mi llamada. Si decido contar algo sobre mi salud, autorizo de forma explícita su tratamiento; compartirlo es opcional.", "boton": "Continuar a la agenda"}, "test-whatsapp": {"aviso": "Tu resultado incluye información sobre tu salud y tus hábitos, que son datos sensibles. Enviarlo es opcional: el test funciona igual si no lo envías. Si lo envías, Nayiko Castillo (Nayikoach) lo recibe por WhatsApp junto con tu número y lo usa solo para preparar tu llamada.", "t": "He leído y acepto los Términos y condiciones.", "p": "He leído la Política de privacidad y autorizo de forma explícita el tratamiento de los datos de salud y hábitos que incluye mi resultado, para que Nayiko prepare nuestra llamada.", "boton": "Envíame tu resultado por WhatsApp"}};
   var AGENDA = "https://calendar.app.google/";
 
-  /* Oferta limitada: bono Bienestar Connect con 25 % de descuento, del 25 al 31 dic 2026 (hora de Bogotá).
+  /* Oferta limitada: bono Bienestar Connect con 25 % de descuento, del 25 dic 2026 al 6 ene 2027 (hora de Bogotá).
      Para verla antes de tiempo, agrega ?oferta=1 al enlace. */
-  var OFERTA_DESDE = Date.parse("2026-12-25T00:00:00-05:00"), OFERTA_HASTA = Date.parse("2027-01-01T00:00:00-05:00");
+  var OFERTA_DESDE = Date.parse("2026-12-25T00:00:00-05:00"), OFERTA_HASTA = Date.parse("2027-01-07T00:00:00-05:00");
   var AGREGADOS = ["Mentoría de Etiquetado Nutricional", "Loncheras Saludables (presencial)", "Mentoría en Ejercicio y Movimiento"];
   function ofertaActiva() {
     var n = Date.now();
@@ -516,7 +516,7 @@ img{max-width:100%}
   }
   function ofertaBloque() {
     var h = '<div class="nkc-oferta" id="nk-oferta-box"><h3>Oferta limitada: 25 % en tu bono de Bienestar Connect</h3>' +
-      '<p>Del 25 al 31 de diciembre. Si quieres, súmale a tu proceso alguno de estos (son opcionales y no tienen descuento):</p>';
+      '<p>Hasta el 6 de enero. Si quieres, súmale a tu proceso alguno de estos (son opcionales y no tienen descuento):</p>';
     for (var i = 0; i < AGREGADOS.length; i++) h += '<label><input type="checkbox" data-nk-agregado value="' + esc(AGREGADOS[i]) + '"> <span>' + esc(AGREGADOS[i]) + '</span></label>';
     return h + '<small>El descuento aplica solo al bono de Bienestar Connect. Nayiko te confirma por WhatsApp cómo comprarlo y cómo usarlo.</small></div>';
   }
